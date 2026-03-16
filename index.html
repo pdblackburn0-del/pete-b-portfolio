@@ -3,42 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pete Blackburn - Portfolio</title>
+    <title>Pete Blackburn - Web Developer</title>
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <header></header>
-        <h1>Pete Blackburn</h1>
-        <nav>
-            <ul>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo-container">
+                <img src="assets/images/pb-logo.png" alt="Pete Blackburn Logo" class="logo">
+            </div>
+            <ul class="nav-menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
+
+    <!-- Main Content -->
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hi, I'm Pete Blackburn, a software developer with a passion for creating innovative solutions. I have experience in various programming languages and frameworks, and I enjoy working on projects that challenge me to learn and grow.</p>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Pete Blackburn</h1>
+                <p class="hero-subtitle">Full Stack Web Developer</p>
+                <p class="hero-description">Building beautiful, responsive, and high-performance web applications</p>
+                <a href="#contact" class="cta-button">Let's Work Together</a>
+            </div>
         </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <ul>
-                <li><strong>Project A:</strong> A web application that helps users manage their tasks efficiently.</li>
-                <li><strong>Project B:</strong> An open-source library for data visualization in Python.</li>
-                <li><strong>Project C:</strong> A mobile app that connects local businesses with customers.</li>
-            </ul>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <p class="section-text">
+                    I'm a passionate web developer with expertise in creating modern, user-friendly websites and applications. 
+                    I specialize in full-stack development, combining clean code with exceptional design to deliver solutions 
+                    that make an impact. With experience in both frontend and backend technologies, I'm committed to staying 
+                    at the forefront of web development.
+                </p>
+            </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>You can reach me at:</p>
-            <ul>
-                <li>Email: pete.blackburn@example.com</li>
-                <li>Phone: (123) 456-7890</li>
-            </ul>
+        <!-- Projects Section -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <h2>Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Task Management App</h3>
+                        <p>A responsive web application that helps teams manage projects and collaborate efficiently.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>E-commerce Platform</h3>
+                        <p>Full-featured online store with secure payment processing and inventory management.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">Stripe</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Data Visualization Dashboard</h3>
+                        <p>Interactive analytics dashboard for real-time data insights and reporting.</p>
+                        <div class="project-tags">
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <ul class="skill-list">
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript</li>
+                            <li>React & Vue.js</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <ul class="skill-list">
+                            <li>Node.js & Express</li>
+                            <li>Python</li>
+                            <li>RESTful APIs</li>
+                            <li>Database Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools & Technologies</h3>
+                        <ul class="skill-list">
+                            <li>Git & GitHub</li>
+                            <li>Docker</li>
+                            <li>AWS</li>
+                            <li>Webpack & Build Tools</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p class="section-text">
+                    I'd love to hear from you! Whether you have a project in mind or just want to chat about web development, 
+                    feel free to reach out.
+                </p>
+                <div class="contact-info">
+                    <a href="mailto:pete.blackburn@example.com" class="contact-link">
+                        <span class="contact-label">Email:</span> pete.blackburn@example.com
+                    </a>
+                    <a href="tel:+11234567890" class="contact-link">
+                        <span class="contact-label">Phone:</span> (123) 456-7890
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Pete Blackburn. All rights reserved.</p>
+    </footer>
 </body>
 </html>
